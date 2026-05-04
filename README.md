@@ -1,16 +1,15 @@
-## Hi there 👋
+# Привет 👋, я Yerkow
 
-<!--
-**yerk0w/yerk0w** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Backend / AI developer  
+📍 Казахстан  
+🚀 Работаю с: Python, FastAPI, TensorFlow  
 
-Here are some ideas to get you started:
+## 🧠 Навыки
+- Python
+- JavaScript
+- SQL
+- Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Контакты
+- Telegram: @yourusername
+- Email: your@email.com
